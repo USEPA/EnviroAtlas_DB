@@ -1,0 +1,3 @@
+layerID,subTopicID,popup,name
+563,7,"{""showAttachments"":false,""fieldInfos"":[{""fieldName"":""Pop"",""label"":""Population 2020 [Pacific Territories] - Census block group"",""format"":{""digitSeparator"":true,""places"":0},""visible"":""true""}],""title"":""Census Block Group: {AFFGEOID}""}",Population 2020 [Pacific Territories] - Census block group
+572,7,"{""showAttachments"":false,""fieldInfos"":[{""fieldName"":""Pop"",""label"":""Population 2020 [Pacific Territories] - Census place"",""format"":{""digitSeparator"":true,""places"":0},""visible"":""true""}],""title"":""Census Place: {AFFGEOID}""}",Population 2020 [Pacific Territories] - Census place
